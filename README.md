@@ -59,3 +59,11 @@ Tenho conhecimentos em Python, JavaScript, React, Node.js, HTML, CSS e MySQL, al
         src="https://github-readme-stats.vercel.app/api/top-langs/?username=TSRichard&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
     />
 </p>
+
+
+### 📊 Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TSRichard&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TSRichard&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8)
+
