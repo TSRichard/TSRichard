@@ -45,25 +45,6 @@ Tenho conhecimentos em Python, JavaScript, React, Node.js, HTML, CSS e MySQL, al
 
 ### 📊 Estatísticas
 
-<p>
-    <img 
-        align="left" 
-        alt="GitHub Stats" 
-        height="180" 
-        src="https://github-readme-stats.vercel.app/api?username=TSRichard&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-    />
-    <img 
-        align="left" 
-        alt="Linguagens mais utilizadas" 
-        height="180" 
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=TSRichard&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
-    />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TSRichard&show_icons=true&theme=tokyonight&locale=pt-br&hide=contribs)
 
-
-### 📊 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TSRichard&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TSRichard&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8)
-
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TSRichard&theme=tokyonight&layout=compact&langs_count=8)
